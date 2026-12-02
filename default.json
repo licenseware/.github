@@ -17,12 +17,12 @@
       "customType": "regex",
       "datasourceTemplate": "docker",
       "depTypeTemplate": "manifest-image",
-      "description": "# renovate: docker=<image> above image: <image>:<tag> in YAML. The first pattern finds the annotated line, the second reads the image reference inside it, so that a digest can be written next to the tag.",
+      "description": "# renovate: docker=<image> above image: <image>:<tag> or imageName: <image>:<tag> in YAML. The first pattern finds the annotated line, the second reads the image reference inside it, so that a digest can be written next to the tag.",
       "managerFilePatterns": [
         "/\\.ya?ml$/"
       ],
       "matchStrings": [
-        "#\\s?renovate: docker=\\S+(?:\\s+versioning=(?<versioning>\\S+))?\\s+image:\\s*\\S+",
+        "#\\s?renovate: docker=\\S+(?:\\s+versioning=(?<versioning>\\S+))?\\s+image(?:Name)?:\\s*\\S+",
         "(?<depName>[^\\s:@\"']+):(?<currentValue>[\\w.\\-]+)(?:@(?<currentDigest>sha256:[a-f0-9]+))?"
       ],
       "matchStringsStrategy": "recursive",
