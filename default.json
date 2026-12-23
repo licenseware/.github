@@ -139,6 +139,10 @@
   "prConcurrentLimit": 20,
   "prHourlyLimit": 0,
   "rebaseWhen": "conflicted",
+  "schedule": [
+    "before 6am on monday"
+  ],
+  "updateNotScheduled": false,
   "vulnerabilityAlerts": {
     "enabled": true,
     "groupName": null,
